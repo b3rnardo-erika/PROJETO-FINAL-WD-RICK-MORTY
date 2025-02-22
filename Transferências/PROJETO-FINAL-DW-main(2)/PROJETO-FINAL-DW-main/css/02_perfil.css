@@ -1,0 +1,80 @@
+
+
+main{
+    background: linear-gradient(to right, #000000, #067777);
+    box-shadow: 15px 20px 30px black;
+    border-radius: 20px;
+    position: relative;
+    left:12%;
+    top: 50px;
+    width: 500px;
+
+    margin: auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#alterarConta{
+    position: relative;
+    top: 150px;
+    left: 30px;
+    font-size: 10px;
+    transition: .20s;
+    cursor: pointer;
+}
+
+#alterarConta:hover{
+    color: gray;
+}
+
+main p{
+    color: white;
+}
+
+#fotoNome{
+    display: flex;
+}
+
+#fotoPerfil{
+    position: relative;
+    left:10%;
+    top: 20px;
+    width: 100px;
+    border-radius: 100%;
+    border: solid 2px greenyellow;
+    
+}
+
+#nome{
+    position: relative;
+    top: 40px;
+    left:10%;
+    font-weight: 700;
+}
+
+#conta{
+    font-size: 10px;
+    padding-left: 30%;
+}
+
+
+span{
+    color: red;
+}
+
+.Dados-do-perfil {
+    font-weight: 700;
+    font-size: small;
+    transition: .20s;
+    
+}
+
+.Dados-do-perfil:hover {
+    color: darkgray;
+}
+
+#deletar{
+    color: red;
+}
